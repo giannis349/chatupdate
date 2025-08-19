@@ -1,0 +1,9 @@
+version: 0.0.1-alpha.3
+files:
+  - url: Wieso-chatbot-Setup-0.0.1-alpha.3.exe
+    sha512: zIpl36Bq36xRXj2ByzDwC0Ztbex5LBn2GEsfIC2MsH5lkS8MfhjD9QCSSJ2ULq6iG1vXf82sAakdSiXqq3/Ehg==
+    size: 882201910
+    isAdminRightsRequired: true
+path: Wieso-chatbot-Setup-0.0.1-alpha.3.exe
+sha512: zIpl36Bq36xRXj2ByzDwC0Ztbex5LBn2GEsfIC2MsH5lkS8MfhjD9QCSSJ2ULq6iG1vXf82sAakdSiXqq3/Ehg==
+releaseDate: '2025-08-19T05:25:26.942Z'
